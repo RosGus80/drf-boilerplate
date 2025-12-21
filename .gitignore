@@ -1,5 +1,3 @@
 /venv/
 .env
 /media/
-/users/migrations/
-/main/migrations/
