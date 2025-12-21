@@ -1,4 +1,5 @@
 /venv/
 .env
 /media/
-/migrations/
+/users/migrations/
+/main/migrations/
